@@ -13,7 +13,7 @@
     "test:e2e": "playwright test",
     "check": "npm run build && npm test",
     "deploy:api": "wrangler deploy --config wrangler.worker.jsonc",
-    "deploy:web": "wrangler pages deploy dist --project-name strikeops --config wrangler.pages.jsonc",
+    "deploy:web": "wrangler pages deploy dist --project-name strikeops",
     "build:web": "vite build && node scripts/sw.mjs",
     "test:unit": "vitest run tests/unit"
   },

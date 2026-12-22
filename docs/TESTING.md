@@ -23,6 +23,7 @@ Fixtures are served only by `tests/server.mjs` on a local test port and explicit
 - Open-Meteo forecast: HTTP 200; hourly/daily and original Unix time fields inspected.
 - Running local Cloudflare Worker: `/api/health` correctly reports configuration and rate-limiting binding; weather returns 168 hourly values and seven days; bounded DEA request returns its actual records. NASA was not queried without a MAP_KEY.
 - Visual browser inspection: actual OSM map and Open-Meteo forecast rendered against the local Worker. No operational fixture records were used in that check.
+- Production deployment at https://strikeops.pages.dev/: HTML, manifest, service worker and health endpoint returned HTTP 200; Open-Meteo returned 168 hourly values/seven days and a bounded DEA request returned actual detections. Native rate limiting and static security headers were confirmed. The disabled incident adapter returned HTTP 503 with its explicit configuration explanation. The deployed map and forecast were also checked in the browser.
 
 Testing found and fixed MapLibre worker packaging, CSS map sizing, dark-mode inherited text colour, WebKit file-object IndexedDB writes and immediate-reload journal durability. Files are stored as bytes, reconstructed as local blobs for viewing. Personal mutations become visible after their database transaction completes; a failed save remains explicit.
 

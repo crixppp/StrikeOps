@@ -5,11 +5,11 @@ The frontend uses Pages. A Pages Function forwards same-origin `/api/*` requests
 ## Connect the account
 
 ```sh
-npx wrangler login
+npx wrangler login --use-keyring --scopes account:read user:read workers_scripts:write pages:write
 npx wrangler whoami
 ```
 
-Complete Cloudflare OAuth in the browser and select the intended account. Never paste tokens into chat or commit them. Wrangler stores its OAuth credential in its own configuration outside this repository. CI deployments should use a narrowly scoped token from a secret store.
+Complete Cloudflare OAuth in the browser and select the intended account. Never paste tokens into chat or commit them. Wrangler encrypts its local OAuth credential file and stores the encryption key in macOS Keychain when `--use-keyring` is selected. CI deployments should use a narrowly scoped token from a secret store.
 
 ## Deploy the API
 
@@ -36,10 +36,10 @@ The incident adapter defaults to disabled. Confirm EMV developer terms, redistri
 ```sh
 npm run build
 npx wrangler pages project create strikeops --production-branch main
-npm run deploy:web
+npm run deploy:web -- --branch main
 ```
 
-If the name is taken, choose a unique Pages name and update `wrangler.pages.jsonc` and the package deploy script. Keep the `API` service binding’s Worker name consistent. Deploy from the repository root so Wrangler compiles `functions/`; dashboard drag-and-drop of only `dist/` does not establish this API configuration. Production and preview both need `API → strikeops-api`. Redeploy after binding changes.
+If the name is taken, choose a unique Pages name and update `wrangler.jsonc` and the package deploy script. Keep the `API` service binding’s Worker name consistent. Deploy from the repository root so Wrangler compiles `functions/`; dashboard drag-and-drop of only `dist/` does not establish this API configuration. Production and preview both need `API → strikeops-api`. Redeploy after binding changes. Pages requires the standard root `wrangler.jsonc` filename; its deploy command does not accept a custom configuration path. Use `--branch main` for production; another branch creates a preview deployment.
 
 ## Git integration alternative
 
@@ -57,14 +57,9 @@ The included GitHub workflow validates code only; it requires no Cloudflare secr
 - Check actual static responses for CSP, referrer policy, nosniff and frame restrictions. API responses have their own security/cache headers.
 - Perform real-iPhone tests: Home Screen install, safe areas, both orientations, storage quota/eviction, PDF/photo viewing and denied permissions.
 
-## Local integrated preview
+## Local development
 
-```sh
-npm run build
-npx wrangler pages dev --config wrangler.pages.jsonc --config wrangler.worker.jsonc
-```
-
-Multi-config Pages/Worker development is experimental. `npm run dev` is the simpler development path. Browser fixture tests use a local production preview and do not require external credentials.
+Use `npm run dev` for the Vite frontend and local API Worker. Browser fixture tests use an isolated local production build and do not require external credentials.
 
 ## Quotas and backups
 

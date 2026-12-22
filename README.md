@@ -1,5 +1,7 @@
 # StrikeOps
 
+**Live app:** [strikeops.pages.dev](https://strikeops.pages.dev/). See [deployment status](docs/DEPLOYMENT_STATUS.md) for verified services and remaining setup.
+
 A mobile-first, local-first field companion for personal Victorian bushfire deployments. React, TypeScript, Vite, Tailwind, MapLibre, IndexedDB, Cloudflare Workers and Pages. No mandatory account, analytics or advertising.
 
 **Unofficial and supplementary.** StrikeOps is not an official CFA application. It does not replace authorised systems, warnings, incident briefings or instructions. Missing reports do not establish safety. Thermal detections are not confirmed fires or boundaries.
