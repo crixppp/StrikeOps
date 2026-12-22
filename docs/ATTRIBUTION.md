@@ -1,0 +1,19 @@
+# Licensing and attribution
+
+Interface/source code: MIT, see `LICENSE`. The custom icon is part of the project source and uses no CFA insignia. StrikeOps has no official CFA affiliation.
+
+| Component/data                                                 | Attribution and conditions                                                                                                                                                                         |
+| -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| React / React DOM, Vite, TypeScript, Tailwind CSS, Lucide, idb | Open-source packages; retain each installed package's licence. Lucide icons: ISC.                                                                                                                  |
+| MapLibre GL JS                                                 | BSD-3-Clause; map renderer, not data ownership.                                                                                                                                                    |
+| proj4js / mgrs                                                 | Open-source coordinate libraries; retain package licences. Values are displayed as WGS84; coordinate conversion is not an operational navigation assurance.                                        |
+| OpenStreetMap street tiles                                     | © OpenStreetMap contributors. Data ODbL: https://www.openstreetmap.org/copyright. Follow https://operations.osmfoundation.org/policies/tiles/. No bulk/offline tile download.                      |
+| Open-Meteo weather                                             | Weather data by Open-Meteo.com, CC BY 4.0. Attribution linked near weather. Free hosted API non-commercial conditions and quotas: https://open-meteo.com/en/terms.                                 |
+| GeoNames via Open-Meteo                                        | Location data by GeoNames via Open-Meteo, CC BY 4.0. Search attribution shown.                                                                                                                     |
+| DEA Hotspots                                                   | Geoscience Australia, 2020, Digital Earth Australia Hotspots dataset, Canberra. https://pid.geoscience.gov.au/dataset/ga/111881. CC BY 4.0. Not for safety-of-life decisions.                      |
+| NASA FIRMS                                                     | NASA FIRMS / EOSDIS; original satellite sources and acquisition metadata preserved. Recheck https://firms.modaps.eosdis.nasa.gov/ for current use/citation conditions.                             |
+| CFA / EMV                                                      | Original classifications, source timestamps, published size and agency preserved. JSON adapter disabled pending developer conditions. RSS conditions are not assumed to cover JSON redistribution. |
+| BOM, VicTraffic, Vicmap, Windy, Jobyyy and member systems      | External links only in this release; no protected material or restricted information bundled. Their own terms apply.                                                                               |
+| Personal imports                                               | Belong to their owners. Users must have permission to store them. Stored locally, never uploaded.                                                                                                  |
+
+The CC BY 4.0 licence: https://creativecommons.org/licenses/by/4.0/. Display filtering, formatting and weather variable selection are application transformations; no provider endorsement is implied. App data-source registry documents source-specific restrictions and revalidation links.

@@ -1,0 +1,10 @@
+{
+  "id": "/", "name": "StrikeOps — Field Companion", "short_name": "StrikeOps",
+  "description": "Unofficial personal bushfire situational awareness and deployment tools.",
+  "start_url": "/", "scope": "/", "display": "standalone", "orientation": "any",
+  "background_color": "#f5f6f2", "theme_color": "#152e2d", "lang": "en-AU",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "name": "strikeops",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --host 127.0.0.1",
+    "dev:api": "wrangler dev --config wrangler.worker.jsonc --port 8787",
+    "build": "tsc --noEmit && vite build && node scripts/sw.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check": "npm run build && npm test",
+    "deploy:api": "wrangler deploy --config wrangler.worker.jsonc",
+    "deploy:web": "wrangler pages deploy dist --project-name strikeops --config wrangler.pages.jsonc",
+    "build:web": "vite build && node scripts/sw.mjs",
+    "test:unit": "vitest run tests/unit"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "lucide-react": "^1.95.0",
+    "maplibre-gl": "^6.23.1",
+    "mgrs": "^2.2.0",
+    "proj4": "^2.23.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.176.2"
+  }
+}
