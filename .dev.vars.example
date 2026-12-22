@@ -1,0 +1,5 @@
+# Worker-only secrets. Never use a VITE_ prefix for credentials.
+# Enable only after EMV's developer terms/permission have been confirmed for your use.
+INCIDENT_FEED_ENABLED=false
+# Free NASA MAP_KEY: https://firms.modaps.eosdis.nasa.gov/api/map_key/
+FIRMS_MAP_KEY=
